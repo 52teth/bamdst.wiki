@@ -1,13 +1,13 @@
 # # **bam文件测序深度统计-bamdst**
 
 ## 下载并安装：下载安装包并解压后，
-`git clone https://github.com/shiquan/bamdst.git`
-`cd bamdst/`
-`make`
+1. `git clone https://github.com/shiquan/bamdst.git`
+1. `cd bamdst/`
+1. `make`
 ## 软件用法：
-`bamdst --help`
-`USAGE : bamdst [OPTION] -p <probe.bed> -o <output_dir> [in1.bam [in2.bam ... ]]`
-`or : bamdst [OPTION] -p <probe.bed> -o <output_dir> -`
+1. `bamdst --help`
+1. `USAGE : bamdst [OPTION] -p <probe.bed> -o <output_dir> [in1.bam [in2.bam ... ]]`
+1. `or : bamdst [OPTION] -p <probe.bed> -o <output_dir> -`
 **区域文件和输出目录是必要的，并且需要注意bed的格式，字段与字段之间一定是制表符，几个空格是不对的！**
 
 ### example/文件示例：
@@ -87,4 +87,6 @@
 [flank] Coverage (>=4x) // Ratio of flank bases with depth greater than or equal to 4x.
 [flank] Coverage (>=10x) // Ratio of flank bases with depth greater than or equal to 10x.
 [flank] Coverage (>=30x) // Ratio of flank bases with depth greater than or equal to 30x.
+
+***
 
