@@ -1,20 +1,21 @@
-bam文件测序深度统计-bamdst
-下载并安装：下载安装包并解压后，
-git clone https://github.com/shiquan/bamdst.git
-cd bamdst/
-make
-软件用法：
-bamdst --help
-USAGE : bamdst [OPTION] -p <probe.bed> -o <output_dir> [in1.bam [in2.bam ... ]]
-or : bamdst [OPTION] -p <probe.bed> -o <output_dir> -
-区域文件和输出目录是必要的，并且需要注意bed的格式，字段与字段之间一定是制表符，几个空格是不对的！
+# # **bam文件测序深度统计-bamdst**
 
-example/文件示例：
-有一个bed区域文件和bam文件：MT-RNR1.bed, test.bam
+## 下载并安装：下载安装包并解压后，
+`git clone https://github.com/shiquan/bamdst.git`
+`cd bamdst/`
+`make`
+## 软件用法：
+`bamdst --help`
+`USAGE : bamdst [OPTION] -p <probe.bed> -o <output_dir> [in1.bam [in2.bam ... ]]`
+`or : bamdst [OPTION] -p <probe.bed> -o <output_dir> -`
+**区域文件和输出目录是必要的，并且需要注意bed的格式，字段与字段之间一定是制表符，几个空格是不对的！**
+
+### example/文件示例：
+**有一个bed区域文件和bam文件：MT-RNR1.bed, test.bam**
 
 安装好后，需要准备.bed文件及.bam文件，以软件提供的MT-RNR1.bed和test.bam为例：
-./bamdst-master/bamdst -p ./bamdst-master/example/MT-RNR1.bed -o ./test ./bamdst-master/example/test.bam
-结果输出：
+`./bamdst-master/bamdst -p ./bamdst-master/example/MT-RNR1.bed -o ./test ./bamdst-master/example/test.bam`
+**结果输出：**
 -coverage.report
 -cumu.plot
 -insert.plot
